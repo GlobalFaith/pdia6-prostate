@@ -110,9 +110,9 @@ Rscript R/06_validation.R
 
 ## References
 
-1. Cunliffe HE, et al. PDIA6 and Maspin in Prostate Cancer. *Anticancer Research* 2023;43(12):5331. https://ar.iiarjournals.org/content/43/12/5331
-2. Cheng H, et al. PDIA6 modulates apoptosis and autophagy of non-small cell lung cancer cells via the MAP4K1/JNK signaling pathway. *eBioMedicine* 2019. https://doi.org/10.1016/j.ebiom.2019.03.045
-3. Tian et al. PDIA6-SCD1 Axis Rewires Lipid Metabolism to Drive Gastric Cancer Progression. *Advanced Science* 2026. https://pubmed.ncbi.nlm.nih.gov/42234404/
+1. Smulders-Srinivasan TK, Jenkinson SE, Brown LJ, Lenis VP, Bass R. PDIA6 and Maspin in Prostate Cancer. *Anticancer Research* 2023 Dec;43(12):5331–5340. doi:10.21873/anticanres.16736. PMID: 38030170.
+2. Bai Y, Liu X, Qi X, Liu X, Peng F, Li H, Fu H, Pei S, Chen L, Chi X, Zhang L, Zhu X, Song Y, Wang Y, Meng S, Jiang T, Shao S. PDIA6 modulates apoptosis and autophagy of non-small cell lung cancer cells via the MAP4K1/JNK signaling pathway. *EBioMedicine* 2019 Apr;42:311–325. doi:10.1016/j.ebiom.2019.03.045.
+3. Tian Z, Cheng Y, Zhou J, Li R, Sun Q, Wang D, et al. PDIA6–SCD1 Axis Rewires Lipid Metabolism to Drive Gastric Cancer Progression. *Advanced Science* 2026;13(48):e75923. doi:10.1002/advs.75923. PMID: 42234404. (Tian and Cheng contributed equally as co-first authors.)
 
 ## Licence
 
