@@ -73,6 +73,7 @@ TCGA-PRAD carries roughly 56 biochemical recurrence events among ~404 cases with
 
 ```
 R/
+  00_inspect_sources.R    print what Xena actually holds; RUN THIS FIRST
   01_download_data.R      retrieve TCGA-PRAD and GSE70769
   02_clean_clinical.R     harmonise clinical variables, derive grade group
   03_expression_qc.R      distributions, transformation, tumour vs normal
@@ -100,6 +101,7 @@ BiocManager::install(c("UCSCXenaTools", "TCGAbiolinks", "GEOquery"))
 ## Reproducing
 
 ```bash
+Rscript R/00_inspect_sources.R   # inventory first; fix column names in 02
 Rscript R/01_download_data.R
 Rscript R/02_clean_clinical.R
 Rscript R/03_expression_qc.R
