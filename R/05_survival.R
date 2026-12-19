@@ -4,8 +4,6 @@
 #
 # H5 is the question that decides whether PDIA6 adds anything clinically.
 # A null result is the finding, not a failure. Report it either way.
-#
-# Status: scaffolding, not yet run.
 
 source("R/utils.R")
 

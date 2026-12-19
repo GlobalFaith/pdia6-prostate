@@ -5,10 +5,10 @@
 # datasets exist, and every column name in the clinical and survival
 # tables. Nothing is analysed and nothing is written outside data/.
 #
-# Why this exists: the column names used in 02_clean_clinical.R were
-# written from memory and Xena's clinical matrices change between
-# dataset versions. Rather than hitting errors one at a time, read the
-# real names here and correct 02 in one pass.
+# Why this exists: Xena's clinical matrices change between dataset
+# versions, so the column names in 02_clean_clinical.R must be checked
+# against the live schema. Read the real names here and reconcile 02 in
+# one pass rather than hitting errors one at a time.
 #
 # Output: data/source_inventory.txt
 

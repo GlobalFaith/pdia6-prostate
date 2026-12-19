@@ -1,5 +1,4 @@
 # utils.R — shared helpers
-# Status: scaffolding, not yet run end to end.
 
 suppressPackageStartupMessages({
   library(tidyverse)

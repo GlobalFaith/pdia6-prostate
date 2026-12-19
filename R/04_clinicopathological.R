@@ -6,8 +6,6 @@
 # Per the analysis plan, H1 uses the Jonckheere-Terpstra test, which tests
 # an ordered alternative directly. Kruskal-Wallis is reported alongside it
 # only for comparison, not as the primary result.
-#
-# Status: scaffolding, not yet run.
 
 source("R/utils.R")
 

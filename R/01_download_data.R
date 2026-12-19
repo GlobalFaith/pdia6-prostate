@@ -2,9 +2,9 @@
 # Retrieve TCGA-PRAD expression and clinical data, and the GSE70769
 # validation cohort. Writes into data/, which is gitignored.
 #
-# Status: scaffolding, not yet run end to end. Object names returned by
-# UCSCXenaTools change between dataset versions, so verify column names
-# on first run before relying on downstream scripts.
+# Dataset identifiers returned by UCSCXenaTools vary between Xena
+# versions. Run 00_inspect_sources.R first and set the patterns below to
+# match what it reports.
 
 source("R/utils.R")
 

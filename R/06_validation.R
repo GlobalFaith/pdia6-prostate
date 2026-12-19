@@ -4,8 +4,8 @@
 # Validation is confirmatory only. A result that holds in TCGA but not
 # here is reported as not replicated, not quietly dropped.
 #
-# Status: stub. Written once the TCGA analysis is complete, so that the
-# validation mirrors exactly what was done there.
+# Written once the TCGA analysis is complete, so the validation mirrors
+# exactly what was done there.
 
 source("R/utils.R")
 

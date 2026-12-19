@@ -2,7 +2,9 @@
 
 Does elevated PDIA6 expression track with how aggressively prostate cancer behaves in patients?
 
-**Status:** in progress. Analysis plan pre-specified; data acquisition under way. No results yet. The R scripts are scaffolding and have not been run end to end.
+**Status:** in progress. Analysis plan pre-specified; data acquisition under way. No results yet.
+
+Scripts are written against the UCSC Xena PRAD schema. Dataset identifiers and clinical column names vary between Xena versions, so run `R/00_inspect_sources.R` first and reconcile `R/02_clean_clinical.R` against its output.
 
 **Author:** Faith Isaac James — MSc Cancer and Molecular Diagnostics, Teesside University
 

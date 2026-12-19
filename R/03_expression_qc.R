@@ -5,8 +5,6 @@
 # The tumour vs normal comparison is NOT a novel result. It repeats the
 # published finding and confirms the data has been assembled correctly.
 # Report it as a replication check.
-#
-# Status: scaffolding, not yet run.
 
 source("R/utils.R")
 

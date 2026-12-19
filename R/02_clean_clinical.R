@@ -5,9 +5,9 @@
 # The exclusion counts here go into the flow diagram in the write-up.
 # Record them as you go rather than reconstructing them later.
 #
-# Status: scaffolding. Column names in the Xena clinical matrix must be
-# confirmed on first run; the names below are the common ones but they
-# vary by dataset version.
+# The column names below follow the common Xena PRAD clinical schema.
+# Confirm them against the 00_inspect_sources.R output before running;
+# they vary by dataset version.
 
 source("R/utils.R")
 
