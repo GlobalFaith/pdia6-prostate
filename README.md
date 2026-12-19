@@ -2,7 +2,7 @@
 
 Does elevated PDIA6 expression track with how aggressively prostate cancer behaves in patients?
 
-**Status:** in progress, started December 2026. Analysis plan pre-specified; data acquisition under way. No results yet.
+**Status:** in progress. Analysis plan pre-specified; data acquisition under way. No results yet. The R scripts are scaffolding and have not been run end to end.
 
 **Author:** Faith Isaac James — MSc Cancer and Molecular Diagnostics, Teesside University
 
