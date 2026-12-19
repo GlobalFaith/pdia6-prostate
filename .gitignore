@@ -1,0 +1,13 @@
+# Data is downloaded by R/01_download_data.R, never committed.
+data/*
+!data/.gitkeep
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
